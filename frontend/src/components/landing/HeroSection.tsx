@@ -37,7 +37,7 @@ function AnimatedCounter({ value, prefix, suffix }: { value: number; prefix: str
   const display = value < 10 ? count.toFixed(1) : Math.round(count);
 
   return (
-    <span ref={ref} className="text-3xl sm:text-5xl font-black text-white font-[Chakra Petch] tracking-tighter drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]">
+    <span ref={ref} className="text-3xl sm:text-5xl font-black text-[#c6f135] font-[Chakra Petch] tracking-tighter">
       {prefix}{display}{suffix}
     </span>
   );
@@ -59,7 +59,7 @@ function CyclingWord() {
           animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
           exit={{ opacity: 0, y: -15, filter: "blur(4px)", scale: 1.05 }}
           transition={{ duration: 0.4, type: "spring", bounce: 0 }}
-          className="inline-block text-white border-b-4 border-white pb-1"
+          className="inline-block text-[#c6f135] border-b-4 border-[#c6f135] pb-1"
         >
           {cycleWords[index]}
         </motion.span>
@@ -127,7 +127,7 @@ const HeroSection = () => {
           <div className="mt-10 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
               <Link to="/dashboard" className="w-full block">
-                <Button size="lg" className="w-full rounded-none font-bold text-lg h-16 px-10 bg-white text-black hover:bg-gray-200 uppercase tracking-widest relative overflow-hidden group">
+                <Button size="lg" className="w-full rounded-none font-bold text-lg h-16 px-10 bg-[#c6f135] text-black hover:bg-[#b8e52f] hover:shadow-[0_0_20px_rgba(198,241,53,0.4)] uppercase tracking-widest relative overflow-hidden group transition-all duration-300">
                   <span className="relative z-10 flex items-center">
                     Enter Command Center <ArrowRight className="ml-3 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                   </span>
@@ -141,7 +141,7 @@ const HeroSection = () => {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="w-full rounded-none font-bold text-lg h-16 px-10 border-2 border-white/30 text-white bg-transparent hover:bg-white/5 uppercase tracking-widest"
+                  className="w-full rounded-none font-bold text-lg h-16 px-10 border-2 border-[#c6f135]/30 text-white bg-transparent hover:bg-[#c6f135]/5 hover:border-[#c6f135] uppercase tracking-widest transition-all duration-300"
                 >
                   System Specs
                 </Button>
@@ -161,7 +161,7 @@ const HeroSection = () => {
         <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-2 lg:grid-cols-4 divide-x divide-white/10">
           {stats.map((stat, idx) => (
             <div key={idx} className="flex flex-col py-6 px-4 md:px-8 group">
-              <span className="text-[10px] md:text-xs font-bold text-gray-500 uppercase tracking-[0.2em] mb-2 group-hover:text-white transition-colors">{stat.label}</span>
+              <span className="text-[10px] md:text-xs font-bold text-gray-500 uppercase tracking-[0.2em] mb-2 group-hover:text-[#c6f135] transition-colors">{stat.label}</span>
               <AnimatedCounter value={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
             </div>
           ))}

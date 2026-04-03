@@ -27,6 +27,10 @@
     /* Theme Accent (Neon Lime) */
     --accent:        #c6f135;
     --accent-dim:    color-mix(in srgb, var(--accent) 15%, transparent);
+    --primary:       #c6f135;
+    --primary-foreground: #000000;
+    --background:    #151515;
+    --foreground:    #f0f0f0;
     
     /* Status Colors */
     --positive:      #4ade80;
@@ -112,7 +116,7 @@
   padding: 2px 8px;
 }
 
-body-sm {
+.body-sm {
   font-size: 0.8125rem;
   color: var(--text-muted);
 }

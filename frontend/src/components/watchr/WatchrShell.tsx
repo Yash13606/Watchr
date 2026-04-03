@@ -58,7 +58,7 @@ const SIDEBAR_LINKS = [
 
 function WatchrLogo() {
   return (
-    <Link to="/dashboard" className="flex items-center gap-3 overflow-hidden mr-4">
+    <Link to="/" className="flex items-center gap-3 overflow-hidden mr-4">
       <div className="relative w-9 h-9 flex-shrink-0">
         <div className="w-9 h-9 rounded-xl bg-[var(--accent)] text-black flex items-center justify-center shadow-[0_0_20px_rgba(198,241,53,0.3)]">
           <span className="text-xl font-black font-display tracking-tighter select-none">V</span>

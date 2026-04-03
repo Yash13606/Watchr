@@ -54,7 +54,7 @@ const FAQSection = () => (
           <div className="mt-12 pt-8 border-t border-white/10 hidden lg:block">
             <h3 className="text-white text-lg font-bold uppercase tracking-widest mb-3" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>// Manual Override</h3>
             <p className="text-xs font-mono text-gray-500 mb-6 uppercase tracking-widest">Connect with a tactical deployment specialist.</p>
-            <Button className="rounded-none border border-white/30 bg-white text-black hover:bg-transparent hover:text-white transition-all w-full md:w-auto h-12 uppercase tracking-widest font-bold text-xs" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>
+            <Button className="rounded-none border border-[#c6f135]/30 bg-[#c6f135] text-black hover:bg-[#b8e52f] hover:shadow-[0_0_15px_rgba(198,241,53,0.4)] transition-all w-full md:w-auto h-12 uppercase tracking-widest font-bold text-xs" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>
               <Terminal className="mr-2 h-4 w-4" />
               Initialize Contact
             </Button>
@@ -103,7 +103,7 @@ const FAQSection = () => (
       >
         <h3 className="text-white text-lg font-bold uppercase tracking-widest mb-3" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>// Manual Override</h3>
         <p className="text-xs font-mono text-gray-500 mb-6 uppercase tracking-widest max-w-xs mx-auto">Connect with a tactical deployment specialist.</p>
-        <Button className="rounded-none border border-white/30 bg-white text-black hover:bg-transparent hover:text-white transition-all w-full h-12 uppercase tracking-widest font-bold text-xs" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>
+        <Button className="rounded-none border border-[#c6f135]/30 bg-[#c6f135] text-black hover:bg-[#b8e52f] hover:shadow-[0_0_15px_rgba(198,241,53,0.4)] transition-all w-full h-12 uppercase tracking-widest font-bold text-xs" style={{ fontFamily: "'Chakra Petch', sans-serif" }}>
           <Terminal className="mr-2 h-4 w-4" />
           Initialize Contact
         </Button>

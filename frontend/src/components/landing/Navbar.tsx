@@ -217,7 +217,7 @@ const Navbar = () => {
               <span className="text-white/40">v4.2.0</span>
             </div>
             <Link to="/dashboard">
-              <Button className="rounded-none bg-white text-black hover:bg-gray-200 h-10 px-6 text-xs font-bold font-mono tracking-widest uppercase border border-white shadow-[0_0_10px_rgba(255,255,255,0.2)]">
+              <Button className="rounded-none bg-[#c6f135] text-black hover:bg-[#b8e52f] hover:shadow-[0_0_10px_rgba(198,241,53,0.4)] h-10 px-6 text-xs font-bold font-mono tracking-widest uppercase border border-[#c6f135] transition-all duration-300">
                 Initialize_
               </Button>
             </Link>
@@ -253,7 +253,7 @@ const Navbar = () => {
                     key={cat.label}
                     onMouseEnter={() => { setActiveCatIdx(i); setActiveFeatureIdx(0); }}
                     className={`flex w-full items-center justify-between px-4 py-3 text-xs font-bold uppercase tracking-widest transition-all whitespace-nowrap ${
-                      activeCatIdx === i ? "bg-white text-black" : "text-gray-400 hover:bg-white/5 hover:text-white"
+                      activeCatIdx === i ? "bg-[#c6f135] text-black" : "text-gray-400 hover:bg-[#c6f135]/10 hover:text-white"
                     }`}
                   >
                     {cat.label}
@@ -287,7 +287,7 @@ const Navbar = () => {
                           activeFeatureIdx === i ? "bg-[#0A0A0A] border-white/20" : "hover:bg-white/5"
                         }`}
                       >
-                        <div className={`p-2 shrink-0 border ${activeFeatureIdx === i ? "bg-white text-black border-white" : "bg-black text-gray-500 border-white/10 group-hover:text-white group-hover:border-white/30"}`}>
+                        <div className={`p-2 shrink-0 border ${activeFeatureIdx === i ? "bg-[#c6f135] text-black border-[#c6f135]" : "bg-black text-gray-500 border-white/10 group-hover:text-white group-hover:border-white/30"}`}>
                           <Icon className="h-4 w-4" />
                         </div>
                         <span className={`text-sm font-black uppercase font-[Chakra Petch] tracking-wide ${activeFeatureIdx === i ? "text-white" : "text-gray-400 group-hover:text-white"}`}>

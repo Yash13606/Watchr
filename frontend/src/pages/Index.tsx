@@ -30,7 +30,7 @@ const Index = () => {
       <div className="flex flex-col justify-center items-center py-20 px-4 w-full select-none bg-black border-b border-white/10 z-10 relative">
         <WhisperText
           text="Security without compromise."
-          className="font-black text-[#00F0FF] text-3xl sm:text-5xl md:text-6xl tracking-tighter uppercase"
+          className="font-black text-[#c6f135] text-3xl sm:text-5xl md:text-6xl tracking-tighter uppercase"
           delay={100}
           duration={0.5}
           x={-20}

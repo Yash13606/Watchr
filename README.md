@@ -2,7 +2,7 @@
 
 Watchr AI is a high-performance, B2B-ready surveillance platform designed for retail, industrial, and high-security environments. It moves beyond simple detection by utilizing physics-gated heuristics and retail psychology models to distinguish between normal business operations and genuine security threats.
 
-## 核心功能 (Core Features)
+## Core Features
 
 ### 1. 🛡️ Advanced Theft Detection
 - **Hybrid Heuristics**: Detects "Partial Theft" (shaving off items), "Snatch-and-Run" (velocity spikes), and concealment maneuvers.

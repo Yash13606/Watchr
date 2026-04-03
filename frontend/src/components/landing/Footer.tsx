@@ -61,7 +61,7 @@ const Footer = () => {
                   <span className="text-[10px] font-mono font-bold tracking-[0.3em] uppercase">{node.label}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#00F0FF] animate-pulse" />
+                  <div className="w-1.5 h-1.5 rounded-full bg-[#c6f135] animate-pulse" />
                   <span className="text-xs font-mono font-black text-white tracking-[0.1em]">{node.status}</span>
                 </div>
               </div>
@@ -72,7 +72,7 @@ const Footer = () => {
         {/* Link Matrix */}
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4 border-t border-white/10 pt-10">
           <div className="lg:col-span-1">
-            <h4 className="text-[10px] font-black text-[#00F0FF] uppercase tracking-[0.4em] mb-6 flex items-center gap-3">
+            <h4 className="text-[10px] font-black text-[#c6f135] uppercase tracking-[0.4em] mb-6 flex items-center gap-3">
               <Terminal className="w-3 h-3" />
               Connect_Protocol
             </h4>
@@ -81,10 +81,10 @@ const Footer = () => {
                 <a 
                   key={s} 
                   href="#" 
-                  className="group flex items-center justify-between p-3 border border-white/5 hover:border-[#00F0FF]/40 hover:bg-white/5 transition-all duration-300"
+                  className="group flex items-center justify-between p-3 border border-white/5 hover:border-[#c6f135]/40 hover:bg-white/5 transition-all duration-300"
                 >
                   <span className="text-xs font-mono font-bold text-gray-400 group-hover:text-white tracking-[0.3em]">{s}</span>
-                  <Activity className="w-4 h-4 text-white/10 group-hover:text-[#00F0FF] group-hover:animate-pulse" />
+                  <Activity className="w-4 h-4 text-white/10 group-hover:text-[#c6f135] group-hover:animate-pulse" />
                 </a>
               ))}
             </div>
@@ -103,7 +103,7 @@ const Footer = () => {
                       to={link.to} 
                       className="group flex flex-col gap-1 transition-all duration-300"
                     >
-                      <span className="text-[9px] font-mono text-gray-600 group-hover:text-[#00F0FF] transition-colors tracking-widest">{link.id}</span>
+                      <span className="text-[9px] font-mono text-gray-600 group-hover:text-[#c6f135] transition-colors tracking-widest">{link.id}</span>
                       <span className="text-xs font-bold text-gray-400 group-hover:text-white uppercase tracking-widest transition-colors">
                         {link.label}
                       </span>
